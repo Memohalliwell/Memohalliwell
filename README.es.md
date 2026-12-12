@@ -25,6 +25,29 @@ Creo que aprender tecnología significa explorar, equivocarse, experimentar y se
 
 ---
 
+🛠️ Tecnologías y herramientas
+
+💻 Entorno de desarrollo
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,git,github,bash,nodejs,nginx&theme=dark" alt="Linux, Git, GitHub, Bash, Node.js y Nginx"/>
+</p>⚙️ Herramientas y tecnologías
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Termux-Mobile%20Linux-000000?style=for-the-badge&logo=termux&logoColor=white" alt="Termux"/>
+  <img src="https://img.shields.io/badge/Ubuntu-Linux-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu"/>
+  <img src="https://img.shields.io/badge/Zsh-Shell-89e051?style=for-the-badge&logo=zsh&logoColor=black" alt="Zsh"/>
+  <img src="https://img.shields.io/badge/pnpm-Gestor%20de%20paquetes-F69220?style=for-the-badge&logo=pnpm&logoColor=white" alt="pnpm"/>
+  <img src="https://img.shields.io/badge/Nginx-Servidor%20web-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx"/>
+</p>🌱 Actualmente explorando
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Código%20abierto-Explorando-3DA639?style=flat-square&logo=opensourceinitiative&logoColor=white" alt="Código abierto"/>
+  <img src="https://img.shields.io/badge/Inteligencia%20artificial-Aprendiendo-8A2BE2?style=flat-square" alt="Inteligencia artificial"/>
+  <img src="https://img.shields.io/badge/Desarrollo%20web-Aprendiendo-0078D4?style=flat-square" alt="Desarrollo web"/>
+</p>Aprendiendo mediante proyectos, experimentación y mejora continua.
+
+---
 🧠 Áreas de interés
 
 Área| Intereses
