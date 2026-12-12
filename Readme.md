@@ -17,6 +17,29 @@ I'm currently learning, experimenting with different tools, and developing perso
 - 🔍 Enjoy researching and experimenting with new tools.
 - 🎯 Working toward building useful personal projects.
 
+  🛠️ Tech Stack & Tools
+
+💻 Development Environment
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=linux,git,github,bash,nodejs,nginx&theme=dark" alt="Linux, Git, GitHub, Bash, Node.js and Nginx"/>
+</p>⚙️ Tools & Technologies
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Termux-Mobile%20Linux-000000?style=for-the-badge&logo=termux&logoColor=white" alt="Termux"/>
+  <img src="https://img.shields.io/badge/Ubuntu-Linux-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu"/>
+  <img src="https://img.shields.io/badge/Zsh-Shell-89e051?style=for-the-badge&logo=zsh&logoColor=black" alt="Zsh"/>
+  <img src="https://img.shields.io/badge/pnpm-Package%20Manager-F69220?style=for-the-badge&logo=pnpm&logoColor=white" alt="pnpm"/>
+  <img src="https://img.shields.io/badge/Nginx-Web%20Server-009639?style=for-the-badge&logo=nginx&logoColor=white" alt="Nginx"/>
+</p>🌱 Currently Exploring
+
+<p align="left">
+  <img src="https://img.shields.io/badge/Open%20Source-Exploring-3DA639?style=flat-square&logo=opensourceinitiative&logoColor=white" alt="Open Source"/>
+  <img src="https://img.shields.io/badge/Artificial%20Intelligence-Learning-8A2BE2?style=flat-square" alt="Artificial Intelligence"/>
+  <img src="https://img.shields.io/badge/Web%20Development-Learning-0078D4?style=flat-square" alt="Web Development"/>
+</p>Learning by building, experimenting and improving every day.
+
+
 🧠 Areas of Interest
 
 - Artificial Intelligence
