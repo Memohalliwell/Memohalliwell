@@ -1,7 +1,7 @@
 <p align="center">
   <a href="README.md">🇺🇸 English</a> ·
   <a href="README.es.md">🇲🇽 Español</a>
-</p><h1 align="center">Hi, I'm Memohalliwell 👋</h1><h3 align="center">Technology Enthusiast | Developer in Progress | AI Explorer</h3><p align="center">
+</p><h1 align="center">Hi, I'm Guillermo Lugo👋</h1><h3 align="center">Technology Enthusiast | Developer in Progress | AI Explorer</h3><p align="center">
   Exploring technology, learning through practice, and building new things.
 </p>---
 
