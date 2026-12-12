@@ -19,6 +19,7 @@ I'm currently learning, experimenting with different tools, and developing perso
 
   🛠️ Tech Stack & Tools
 
+---
 💻 Development Environment
 
 <p align="left">
@@ -39,6 +40,7 @@ I'm currently learning, experimenting with different tools, and developing perso
   <img src="https://img.shields.io/badge/Web%20Development-Learning-0078D4?style=flat-square" alt="Web Development"/>
 </p>Learning by building, experimenting and improving every day.
 
+---
 
 🧠 Areas of Interest
 
